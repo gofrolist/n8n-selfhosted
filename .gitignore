@@ -1,0 +1,92 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+.envrc
+.env.bak
+!.env.example
+
+# Fly.io
+.fly/
+fly.toml.bak
+
+# n8n local data
+.n8n/
+n8n-data/
+.n8n-encryption-key
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups
+backups/
+*.bak
+*.backup
+*.old
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+/tmp/
+*.pid
+*.seed
+*.pid.lock
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Python (if any Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Node.js (if any Node scripts)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.yarn/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Miscellaneous
+*.orig
+.cache/
+*.cache
